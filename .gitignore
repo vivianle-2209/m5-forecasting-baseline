@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+.ipynb_checkpoints/
+
+# Data (do not commit large raw files)
+*.csv
+*.parquet
+*.pkl
+data/
+
+# OS / Editor
+.DS_Store
+.vscode/
